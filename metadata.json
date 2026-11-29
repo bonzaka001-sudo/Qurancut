@@ -1,0 +1,6 @@
+{
+  "name": "QuranCut",
+  "description": "Application de montage vidéo coranique avec légendes Uthmani synchronisées mot par mot, vérification obligatoire, audio et export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

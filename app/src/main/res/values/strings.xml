@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">QuranCut</string>
+    <string name="home_title">QuranCut Studio</string>
+    <string name="new_project">Nouveau projet</string>
+    <string name="import_project_backup">Importer sauvegarde</string>
+    <string name="verify_always_warning">Vérifiez toujours le texte final avant de publier.</string>
+    <string name="export_keep_screen_on">Gardez l\'écran allumé et l\'application ouverte pendant l\'export.</string>
+    <string name="auto_subtitles_quran_warning">Pour le Coran, utilisez Légendes Coran : la transcription automatique peut déformer le texte.</string>
+</resources>
